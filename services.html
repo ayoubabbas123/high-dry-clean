@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Services | High Dry Clean</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+<style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f7fa;color:#333}
+    header{
+  background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url("logo.png") center / cover no-repeat;
+  color:#fff;
+  padding:80px 16px;
+  text-align:center
+}
+    nav{background:#064a9f;padding:12px;text-align:center;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center}
+    nav a{color:#fff;margin:0 6px;text-decoration:none;font-weight:700}
+    nav a:hover{text-decoration:underline}
+    .langbar{display:flex;gap:8px;margin-left:6px}
+    .langbtn{border:1px solid rgba(255,255,255,.7);background:transparent;color:#fff;padding:6px 10px;border-radius:999px;cursor:pointer;font-weight:700}
+    .langbtn.active{background:#fff;color:#064a9f;border-color:#fff}
+    .container{max-width:1100px;margin:auto;padding:32px 16px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+    h2{color:#0a74da;margin:0 0 10px}
+    .btn{display:inline-block;background:#0a74da;color:#fff;padding:12px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+    .btn:hover{background:#064a9f}
+    footer{background:#064a9f;color:#fff;text-align:center;padding:14px;margin-top:26px}
+    html[dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}
+    html[dir="rtl"] nav{direction:rtl}
+  
+    .headerInner{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap}
+    .logoLink{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+    #siteLogo{display:none}
+    .brandText{display:flex;flex-direction:column;align-items:center}
+    html[dir="rtl"] .headerInner{flex-direction:row-reverse}
+
+  
+    .socialLinks{display:flex;gap:12px;justify-content:center;margin-top:12px}
+    .socialLinks a{color:#fff;font-weight:700;text-decoration:none;padding:8px 12px;border-radius:999px;background:rgba(0,0,0,.35)}
+    .socialLinks a:hover{background:rgba(0,0,0,.6)}
+    
+</style>
+</head>
+
+<body>
+<header>
+  <div class="headerInner">
+    <a href="index.html" class="logoLink" aria-label="High Dry Clean Home">
+      <img id="siteLogo" src="logo.png" alt="High Dry Clean logo" />
+    </a>
+    <div class="brandText">
+<h1 data-i18n="title">Our Services</h1>
+  <p>High Dry Clean</p>
+    </div>
+  </div>
+
+    <div class="socialLinks">
+      <a href="https://www.facebook.com/share/1FBB3ytKD8/?mibextid=wwXIfr" target="_blank" rel="noopener">📘 Facebook</a>
+      <a href="https://www.instagram.com/hd_clean_lb?igsh=dXkwNmV3c2kyYWM%3D&utm_source=qr" target="_blank" rel="noopener">📸 Instagram</a>
+    </div>
+</header>
+
+<nav>
+  <a href="index.html" data-i18n="navHome">Home</a>
+  <a href="services.html" data-i18n="navServices">Services</a>
+  <a href="pricing.html" data-i18n="navPricing">Price List</a>
+  <a href="contact.html" data-i18n="navContact">Contact / Booking</a>
+
+  <div class="langbar">
+    <button class="langbtn active" id="btnEn">EN</button>
+    <button class="langbtn" id="btnAr">AR</button>
+  </div>
+</nav>
+
+<div class="container">
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px">
+    <a class="btn" id="waQuick" href="#" target="_blank" rel="noopener" data-i18n="waQuickBtn">Book on WhatsApp</a>
+    <a class="btn" href="pricing.html" data-i18n="seePricesBtn">See Price List</a>
+  </div>
+
+  <h2 data-i18n="subtitle">What we offer</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3 data-i18n="s1Title">Dry Cleaning</h3>
+      <ul>
+        <li data-i18n="s1a">Suits, dresses, coats</li>
+        <li data-i18n="s1b">Delicates and specialty fabrics</li>
+        <li data-i18n="s1c">Stain treatment (best effort)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="s2Title">Wash & Fold</h3>
+      <ul>
+        <li data-i18n="s2a">Sorted and washed</li>
+        <li data-i18n="s2b">Neatly folded and packed</li>
+        <li data-i18n="s2c">Same-day options</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="s3Title">Ironing & Pressing</h3>
+      <ul>
+        <li data-i18n="s3a">Shirts and pants</li>
+        <li data-i18n="s3b">Formal wear pressing</li>
+        <li data-i18n="s3c">Steam finish</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="s4Title">Home Items</h3>
+      <ul>
+        <li data-i18n="s4a">Duvets (single / double)</li>
+        <li data-i18n="s4b">Blankets & coverlets</li>
+        <li data-i18n="s4c">Curtains & carpets (by type)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<footer>© 2025 High Dry Clean</footer>
+
+<script>
+  const WA_NUMBER = "96170660133";
+  function buildWhatsAppLink(msg){ return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg); }
+
+  function setLang(lang){
+    const html = document.documentElement;
+    html.lang = (lang === "ar") ? "ar" : "en";
+    html.dir  = (lang === "ar") ? "rtl" : "ltr";
+
+    document.getElementById("btnEn").classList.toggle("active", lang !== "ar");
+    document.getElementById("btnAr").classList.toggle("active", lang === "ar");
+
+    const dict = {
+      en: {
+        navHome:"Home", navServices:"Services", navPricing:"Price List", navContact:"Contact / Booking",
+        title:"Our Services", subtitle:"What we offer",
+        waQuickBtn:"Book on WhatsApp", seePricesBtn:"See Price List",
+        s1Title:"Dry Cleaning", s1a:"Suits, dresses, coats", s1b:"Delicates and specialty fabrics", s1c:"Stain treatment (best effort)",
+        s2Title:"Wash & Fold", s2a:"Sorted and washed", s2b:"Neatly folded and packed", s2c:"Same-day options",
+        s3Title:"Ironing & Pressing", s3a:"Shirts and pants", s3b:"Formal wear pressing", s3c:"Steam finish",
+        s4Title:"Home Items", s4a:"Duvets (single / double)", s4b:"Blankets & coverlets", s4c:"Curtains & carpets (by type)"
+      },
+      ar: {
+        navHome:"الرئيسية", navServices:"الخدمات", navPricing:"لائحة الأسعار", navContact:"تواصل / حجز",
+        title:"الخدمات", subtitle:"ماذا نقدم",
+        waQuickBtn:"احجز عبر واتساب", seePricesBtn:"عرض لائحة الأسعار",
+        s1Title:"تنظيف جاف", s1a:"بدلات، فساتين، معاطف", s1b:"أقمشة حساسة وخاصة", s1c:"معالجة بقع (حسب الحالة)",
+        s2Title:"غسيل و طي", s2a:"فرز وغسيل", s2b:"طي وترتيب وتغليف", s2c:"خيارات سريعة",
+        s3Title:"كي و ضغط بخار", s3a:"قمصان وبنطلونات", s3b:"كي ملابس رسمية", s3c:"تشطيب بالبخار",
+        s4Title:"مفروشات منزلية", s4a:"لحف (مفرد / مجوز)", s4b:"حرامات وكوفرلي", s4c:"برادي وسجاد (حسب النوع)"
+      }
+    };
+
+    document.querySelectorAll("[data-i18n]").forEach(el=>{
+      const key = el.getAttribute("data-i18n");
+      const val = dict[lang][key];
+      if(!val) return;
+      el.textContent = val;
+    });
+
+    const msg = (lang === "ar")
+      ? "أهلاً وسهلاً بكم في High Dry Clean! يسعدنا خدمتكم. كيف يمكننا مساعدتكم اليوم؟"
+      : "Welcome to High Dry Clean! We’re glad to serve you. What can we help you with today?";
+    document.getElementById("waQuick").href = buildWhatsAppLink(msg);
+  }
+
+  document.getElementById("btnEn").addEventListener("click", ()=>setLang("en"));
+  document.getElementById("btnAr").addEventListener("click", ()=>setLang("ar"));
+  setLang("en");
+</script>
+</body>
+</html>

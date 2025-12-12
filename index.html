@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>High Dry Clean | Laundry & Dry Cleaning</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+<style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f7fa;color:#333}
+    header{
+  background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url("logo.png") center / cover no-repeat;
+  color:#fff;
+  padding:80px 16px;
+  text-align:center
+}
+    nav{background:#064a9f;padding:12px;text-align:center;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center}
+    nav a{color:#fff;margin:0 6px;text-decoration:none;font-weight:700}
+    nav a:hover{text-decoration:underline}
+    .langbar{display:flex;gap:8px;margin-left:6px}
+    .langbtn{border:1px solid rgba(255,255,255,.7);background:transparent;color:#fff;padding:6px 10px;border-radius:999px;cursor:pointer;font-weight:700}
+    .langbtn.active{background:#fff;color:#064a9f;border-color:#fff}
+    .container{max-width:1100px;margin:auto;padding:32px 16px}
+    .hero{background:#fff;border-radius:10px;padding:22px;box-shadow:0 2px 6px rgba(0,0,0,.1)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px}
+    .card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+    h2{color:#0a74da;margin:0 0 10px}
+    .btn{display:inline-block;background:#0a74da;color:#fff;padding:12px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+    .btn:hover{background:#064a9f}
+    .badge{display:inline-block;background:#eaf1fb;color:#064a9f;padding:6px 12px;border-radius:999px;font-weight:700}
+    .badge-open{background:#e8f7ee;color:#0b6b2f}
+    .badge-closed{background:#fdecec;color:#9b1c1c}
+    footer{background:#064a9f;color:#fff;text-align:center;padding:14px;margin-top:26px}
+
+    .floatBtns{position:fixed;right:14px;bottom:14px;display:flex;flex-direction:column;gap:10px}
+    .floatBtns a{background:#0a74da;color:#fff;padding:12px 14px;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+    .floatBtns a:hover{background:#064a9f}
+
+    html[dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}
+    html[dir="rtl"] nav{direction:rtl}
+  
+    .headerInner{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap}
+    .logoLink{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+    #siteLogo{display:none}
+    .brandText{display:flex;flex-direction:column;align-items:center}
+    html[dir="rtl"] .headerInner{flex-direction:row-reverse}
+
+  
+    .socialLinks{display:flex;gap:12px;justify-content:center;margin-top:12px}
+    .socialLinks a{color:#fff;font-weight:700;text-decoration:none;padding:8px 12px;border-radius:999px;background:rgba(0,0,0,.35)}
+    .socialLinks a:hover{background:rgba(0,0,0,.6)}
+    
+</style>
+</head>
+
+<body>
+<header>
+  <div class="headerInner">
+    <a href="index.html" class="logoLink" aria-label="High Dry Clean Home">
+      <img id="siteLogo" src="logo.png" alt="High Dry Clean logo" />
+    </a>
+    <div class="brandText">
+<h1>High Dry Clean</h1>
+  <p data-i18n="tagline">Professional Laundry & Dry Cleaning • Fast • Reliable • Affordable</p>
+  <div style="margin-top:10px">
+    <span class="badge" data-i18n="freeDelivery">🚚 Free Delivery Available</span>
+  </div>
+    </div>
+  </div>
+
+    <div class="socialLinks">
+      <a href="https://www.facebook.com/share/1FBB3ytKD8/?mibextid=wwXIfr" target="_blank" rel="noopener">📘 Facebook</a>
+      <a href="https://www.instagram.com/hd_clean_lb?igsh=dXkwNmV3c2kyYWM%3D&utm_source=qr" target="_blank" rel="noopener">📸 Instagram</a>
+    </div>
+</header>
+
+<nav>
+  <a href="index.html" data-i18n="navHome">Home</a>
+  <a href="services.html" data-i18n="navServices">Services</a>
+  <a href="pricing.html" data-i18n="navPricing">Price List</a>
+  <a href="contact.html" data-i18n="navContact">Contact / Booking</a>
+
+  <div class="langbar" aria-label="Language toggle">
+    <button class="langbtn active" id="btnEn">EN</button>
+    <button class="langbtn" id="btnAr">AR</button>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="hero">
+    <h2 data-i18n="headline">Fresh. Clean. Ready.</h2>
+    <p data-i18n="heroText">
+      We handle everyday laundry, delicate garments, suits, dresses, and home items. Same-day options available.
+    </p>
+
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+      <a class="btn" href="contact.html" data-i18n="bookBtn">Book a Pickup / Drop-off</a>
+      <a class="btn" id="waQuickHome" href="#" target="_blank" rel="noopener" data-i18n="waQuickBtn">Book on WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3 data-i18n="s1Title">Dry Cleaning</h3>
+      <p data-i18n="s1Text">Professional care for suits, dresses, and delicate items.</p>
+    </div>
+    <div class="card">
+      <h3 data-i18n="s2Title">Wash & Fold</h3>
+      <p data-i18n="s2Text">Convenient service for busy schedules.</p>
+    </div>
+    <div class="card">
+      <h3 data-i18n="s3Title">Ironing & Pressing</h3>
+      <p data-i18n="s3Text">Crisp finish for shirts, pants, and formal wear.</p>
+    </div>
+    <div class="card">
+      <h3 data-i18n="s4Title">Home Items</h3>
+      <p data-i18n="s4Text">Duvets, blankets, coverlets, pillows, and more.</p>
+    </div>
+  </div>
+
+  <div class="grid" style="margin-top:18px">
+    <div class="card">
+      <h2 data-i18n="hoursTitle">Business Hours</h2>
+      <p id="hoursBlock">
+        <b data-i18n="mfLbl">Monday – Friday:</b> 7:00 AM – 7:00 PM<br>
+        <b data-i18n="satLbl">Saturday:</b> 7:00 AM – 1:00 PM<br>
+        <b data-i18n="sunLbl">Sunday:</b> Closed
+      </p>
+      <p id="openStatus" class="badge" style="margin-top:10px"></p>
+      <p style="margin:10px 0 0;color:#555" data-i18n="hoursNote">Call or WhatsApp for pickup times.</p>
+      <p style="margin:8px 0 0;color:#555" data-i18n="satNote">Saturday is a half-day (7:00 AM – 1:00 PM).</p>
+    </div>
+
+    <div class="card">
+      <h2 data-i18n="areaTitle">Free Delivery Area</h2>
+      <p data-i18n="areaText">We deliver to nearby areas. Message us to confirm your location.</p>
+      <ul style="margin:10px 0 0;line-height:1.8">
+        <li data-i18n="area1">Beirut</li>
+        <li data-i18n="area2">Hamra</li>
+        <li data-i18n="area3">Achrafieh</li>
+        <li data-i18n="area4">Verdun</li>
+        <li data-i18n="area5">Ras Beirut</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:18px">
+    <h2 data-i18n="reviewsTitle">Customer Reviews</h2>
+    <div class="grid" style="margin-top:10px">
+      <div class="card" style="box-shadow:none;border:1px solid #e9eef6">
+        <p style="margin:0">⭐⭐⭐⭐⭐</p>
+        <p style="margin:8px 0 0" data-i18n="rev1">“Very clean and fast service. Delivery was on time.”</p>
+      </div>
+      <div class="card" style="box-shadow:none;border:1px solid #e9eef6">
+        <p style="margin:0">⭐⭐⭐⭐⭐</p>
+        <p style="margin:8px 0 0" data-i18n="rev2">“Great ironing quality and friendly staff.”</p>
+      </div>
+      <div class="card" style="box-shadow:none;border:1px solid #e9eef6">
+        <p style="margin:0">⭐⭐⭐⭐⭐</p>
+        <p style="margin:8px 0 0" data-i18n="rev3">“My suit came back perfect. Highly recommended.”</p>
+      </div>
+    </div>
+    <p style="margin-top:12px;color:#555" data-i18n="reviewsNote">
+      Want your review here? Send us a message on WhatsApp.
+    </p>
+  </div>
+</div>
+
+<div class="floatBtns">
+  <a href="tel:+96170800669">📞 Call</a>
+  <a id="waFloat" href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<footer>© 2025 High Dry Clean. All Rights Reserved.</footer>
+
+<script>
+  // WhatsApp: 70 660 133 (Lebanon +961)
+  const WA_NUMBER = "96170660133";
+
+  function buildWhatsAppLink(msg){
+    return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
+  }
+
+  // --- Beirut time OPEN/CLOSED (always Asia/Beirut) ---
+  function getBeirutTimeParts() {
+    const parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "Asia/Beirut",
+      weekday: "short",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false
+    }).formatToParts(new Date());
+
+    const map = {};
+    for (const p of parts) map[p.type] = p.value;
+
+    const weekdayToDay = { Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6 };
+    const day = weekdayToDay[map.weekday];
+    const hour = parseInt(map.hour, 10);
+    const minute = parseInt(map.minute, 10);
+
+    return { day, hour, minute, mins: hour * 60 + minute };
+  }
+
+  function isOpenNowBeirut() {
+    const { day, mins } = getBeirutTimeParts();
+
+    // Sunday closed
+    if (day === 0) return false;
+
+    const open = 7 * 60; // 07:00
+
+    // Mon–Fri: 07:00–19:00
+    if (day >= 1 && day <= 5) return mins >= open && mins < 19 * 60;
+
+    // Saturday: 07:00–13:00
+    if (day === 6) return mins >= open && mins < 13 * 60;
+
+    return false;
+  }
+
+  function pad(n){ return String(n).padStart(2,"0"); }
+
+  function updateOpenBadge() {
+    const el = document.getElementById("openStatus");
+    if (!el) return;
+
+    const lang = (document.documentElement.lang === "ar") ? "ar" : "en";
+    const { hour, minute } = getBeirutTimeParts();
+    const open = isOpenNowBeirut();
+
+    el.classList.remove("badge-open","badge-closed");
+    const time = `${pad(hour)}:${pad(minute)}`;
+
+    if (open) {
+      el.classList.add("badge-open");
+      el.textContent = (lang === "ar")
+        ? `✅ مفتوح الآن (بيروت ${time})`
+        : `✅ OPEN NOW (Beirut ${time})`;
+    } else {
+      el.classList.add("badge-closed");
+      el.textContent = (lang === "ar")
+        ? `⛔ مغلق الآن (بيروت ${time})`
+        : `⛔ CLOSED NOW (Beirut ${time})`;
+    }
+  }
+  // -----------------------------------------------
+
+  function setLang(lang){
+    const html = document.documentElement;
+    html.lang = (lang === "ar") ? "ar" : "en";
+    html.dir  = (lang === "ar") ? "rtl" : "ltr";
+
+    document.getElementById("btnEn").classList.toggle("active", lang !== "ar");
+    document.getElementById("btnAr").classList.toggle("active", lang === "ar");
+
+    const dict = {
+      en: {
+        navHome:"Home", navServices:"Services", navPricing:"Price List", navContact:"Contact / Booking",
+        tagline:"Professional Laundry & Dry Cleaning • Fast • Reliable • Affordable",
+        freeDelivery:"🚚 Free Delivery Available",
+        headline:"Fresh. Clean. Ready.",
+        heroText:"We handle everyday laundry, delicate garments, suits, dresses, and home items. Same-day options available.",
+        bookBtn:"Book a Pickup / Drop-off",
+        waQuickBtn:"Book on WhatsApp",
+        s1Title:"Dry Cleaning", s1Text:"Professional care for suits, dresses, and delicate items.",
+        s2Title:"Wash & Fold", s2Text:"Convenient service for busy schedules.",
+        s3Title:"Ironing & Pressing", s3Text:"Crisp finish for shirts, pants, and formal wear.",
+        s4Title:"Home Items", s4Text:"Duvets, blankets, coverlets, pillows, and more.",
+        hoursTitle:"Business Hours",
+        mfLbl:"Monday – Friday:", satLbl:"Saturday:", sunLbl:"Sunday:",
+        hoursNote:"Call or WhatsApp for pickup times.",
+        satNote:"Saturday is a half-day (7:00 AM – 1:00 PM).",
+        areaTitle:"Free Delivery Area",
+        areaText:"We deliver to nearby areas. Message us to confirm your location.",
+        area1:"Beirut", area2:"Hamra", area3:"Achrafieh", area4:"Verdun", area5:"Ras Beirut",
+        reviewsTitle:"Customer Reviews",
+        rev1:"“Very clean and fast service. Delivery was on time.”",
+        rev2:"“Great ironing quality and friendly staff.”",
+        rev3:"“My suit came back perfect. Highly recommended.”",
+        reviewsNote:"Want your review here? Send us a message on WhatsApp."
+      },
+      ar: {
+        navHome:"الرئيسية", navServices:"الخدمات", navPricing:"لائحة الأسعار", navContact:"تواصل / حجز",
+        tagline:"غسيل و تنظيف جاف • سريع • موثوق • أسعار مناسبة",
+        freeDelivery:"🚚 توصيل مجاني متوفر",
+        headline:"نظافة حقيقية. جاهز للاستلام.",
+        heroText:"نقدّم غسيل يومي وتنظيف جاف للملابس الحساسة والبدلات والفساتين بالإضافة إلى مفروشات المنزل. خيارات سريعة متوفرة.",
+        bookBtn:"احجز استلام / تسليم",
+        waQuickBtn:"احجز عبر واتساب",
+        s1Title:"تنظيف جاف", s1Text:"عناية احترافية بالبدلات والفساتين والقطع الحساسة.",
+        s2Title:"غسيل و طي", s2Text:"خدمة مريحة للجدول المزدحم.",
+        s3Title:"كي و ضغط بخار", s3Text:"نتيجة مرتّبة للقمصان والبنطلونات والملابس الرسمية.",
+        s4Title:"مفروشات منزلية", s4Text:"لحف، حرامات، كوفرلي، مخدّات وغيرها.",
+        hoursTitle:"ساعات العمل",
+        mfLbl:"من الإثنين إلى الجمعة:", satLbl:"السبت:", sunLbl:"الأحد:",
+        hoursNote:"اتصل أو راسلنا على واتساب لتحديد وقت الاستلام.",
+        satNote:"السبت دوام نصف نهار (7:00 صباحًا – 1:00 ظهرًا).",
+        areaTitle:"منطقة التوصيل المجاني",
+        areaText:"نقوم بالتوصيل للمناطق القريبة. راسلنا لتأكيد منطقتك.",
+        area1:"بيروت", area2:"الحمرا", area3:"الأشرفية", area4:"فردان", area5:"رأس بيروت",
+        reviewsTitle:"آراء الزبائن",
+        rev1:"“تنظيف ممتاز وخدمة سريعة. التوصيل كان في الوقت.”",
+        rev2:"“كي ممتاز وتعامل راقٍ.”",
+        rev3:"“البدلة رجعت مثل الجديدة. أنصح بشدة.”",
+        reviewsNote:"بدك تقييمك ينضاف؟ ابعتلنا رسالة على واتساب."
+      }
+    };
+
+    document.querySelectorAll("[data-i18n]").forEach(el=>{
+      const key = el.getAttribute("data-i18n");
+      const val = dict[lang][key];
+      if(!val) return;
+      el.textContent = val;
+    });
+
+    const msg = (lang === "ar")
+      ? "أهلاً وسهلاً بكم في High Dry Clean! يسعدنا خدمتكم. كيف يمكننا مساعدتكم اليوم؟"
+      : "Welcome to High Dry Clean! We’re glad to serve you. What can we help you with today?";
+
+    document.getElementById("waFloat").href = buildWhatsAppLink(msg);
+    document.getElementById("waQuickHome").href = buildWhatsAppLink(msg);
+
+    updateOpenBadge();
+  }
+
+  document.getElementById("btnEn").addEventListener("click", ()=>setLang("en"));
+  document.getElementById("btnAr").addEventListener("click", ()=>setLang("ar"));
+
+  setLang("en");
+  updateOpenBadge();
+  setInterval(updateOpenBadge, 60000);
+</script>
+</body>
+</html>
